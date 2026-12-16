@@ -29,18 +29,18 @@
   "signals": {
     "BTC-USD": {
       "direction": -1,
-      "price": 44946.671875,
-      "bar_time": "2026-12-15 00:00:00"
+      "price": 45696.640625,
+      "bar_time": "2026-12-14 00:00:00"
     },
     "ETH-USD": {
       "direction": -1,
-      "price": 1400.1099853515625,
-      "bar_time": "2026-12-15 00:00:00"
+      "price": 1383.436767578125,
+      "bar_time": "2026-12-14 00:00:00"
     },
     "SOL-USD": {
       "direction": -1,
-      "price": 55.63999938964844,
-      "bar_time": "2026-12-15 00:00:00"
+      "price": 55.79364776611328,
+      "bar_time": "2026-12-14 00:00:00"
     }
   },
   "finalized": false,
@@ -50,6 +50,6 @@
     "SOL-USD"
   ],
   "feature": "price_vs_sma50",
-  "unrealized": 1538.22,
-  "marked_equity": 11538.22
+  "unrealized": 1520.88,
+  "marked_equity": 11520.88
 }
