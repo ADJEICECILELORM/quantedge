@@ -152,7 +152,7 @@ jobs:
         run: |
           cd quantedge
           if grep -q '"finalized": true' shadow-crypto/state.json 2>/dev/null; then
-            gh workflow disable shadow-crypto.yml || true
+            gh workflow disable shadow_crypto.yml || true
           fi
         env:
           GH_TOKEN: ${{ github.token }}
